@@ -1,0 +1,125 @@
+# Butterfly 主题配置（劳动教育课程博客）
+
+nav:
+  logo: /img/favicon.png
+  display_title: true
+  display_post_title: true
+  fixed: false
+
+menu:
+  首页: / || fas fa-home
+  归档: /archives/ || fas fa-archive
+  分类: /categories/ || fas fa-folder-open
+  标签: /tags/ || fas fa-tags
+  关于: /about/ || fas fa-user
+
+social:
+  fab fa-github: https://github.com/giao666111 || Github || '#12413a'
+
+favicon: /img/favicon.png
+
+avatar:
+  img: /img/avatar.png
+  effect: false
+
+disable_top_img: false
+default_top_img: /img/post-banner.png
+index_img: /img/index-banner.png
+archive_img: /img/post-banner.png
+tag_img: /img/post-banner.png
+category_img: /img/post-banner.png
+
+cover:
+  index_enable: true
+  aside_enable: true
+  archives_enable: true
+  default_cover:
+    - /img/cover-data.png
+    - /img/cover-movie1.png
+    - /img/cover-movie2.png
+
+post_meta:
+  page:
+    date_type: created
+    date_format: date
+    categories: true
+    tags: false
+    label: true
+  post:
+    position: left
+    date_type: created
+
+post_copyright:
+  enable: true
+  author_href:
+  license: CC BY-NC-SA 4.0
+  license_url: https://creativecommons.org/licenses/by-nc-sa/4.0/
+
+related_post:
+  enable: true
+  limit: 6
+
+footer:
+  nav:
+  owner:
+    enable: true
+    since: 2026
+  copyright:
+    enable: true
+    version: true
+  custom_text: 劳动教育课程 · 在劳动中理解价值
+
+aside:
+  enable: true
+  hide: false
+  button: true
+  mobile: true
+  position: right
+  display:
+    archive: true
+    tag: true
+    category: true
+  card_author:
+    enable: true
+    description: 劳动教育课程学习与劳动纪实
+    button:
+      enable: true
+      icon: fab fa-github
+      text: GitHub
+      link: https://github.com/giao666111
+  card_announcement:
+    enable: true
+    content: 记录劳动场景，思考技术与人的价值。
+  card_recent_post:
+    enable: true
+    limit: 5
+  card_categories:
+    enable: true
+    limit: 10
+  card_tags:
+    enable: true
+    limit: 20
+
+search:
+  enable: true
+
+inject:
+  head: []
+  bottom:
+    - '<style>
+      :root { --labor-green: #12413a; --labor-brown: #9c753d; }
+      #nav { background: rgba(18, 65, 58, 0.95) !important; color: #fff !important; box-shadow: none !important; }
+      #nav a, #nav .site-name, #nav .menu-nav a { color: #f2f7f5 !important; }
+      #nav .site-name:hover, #nav .menu-nav a:hover { color: #e6c68f !important; }
+      #footer { background: #12413a !important; color: #e7f0ec !important; }
+      #footer a, #footer .footer-meta, #footer .copyright { color: #e7f0ec !important; }
+      body a, .post-meta__categories, .post-meta__link, .category-lists a, .tag-list a { color: #12413a !important; }
+      #post-info a, #post-info .post-meta-categories, #page-header a, #nav a { color: #fff !important; }
+      #aside-content .card-info #card-info-btn { background: #12413a !important; border-color: #12413a !important; color: #fff !important; }
+      .card-author .btn { background: #12413a !important; border-color: #12413a !important; color: #fff !important; }
+      .btn, .pagination .page-number, .pagination .current { background: #12413a !important; border-color: #12413a !important; color: #fff !important; }
+      .post-copyright, .post-copyright__author, .post-copyright__type { border-color: #9c753d !important; }
+      .card-announcement .announcement, .card-author .author-info__name { color: #12413a !important; }
+      #page-header.post-bg { height: 360px !important; }
+      #page-header.full_page { height: 860px !important; }
+      </style>'
